@@ -12,7 +12,6 @@ node_modules/
 /.cache/
 .sass-cache/
 
-.vscode/
 
 /_gh_pages/
 /site/docs/**/dist/
@@ -23,3 +22,4 @@ node_modules/
 /percy.sh
 /src/pages/playground.html
 /src/pages/features.html
+config.bat
